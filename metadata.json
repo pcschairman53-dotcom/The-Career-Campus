@@ -1,0 +1,6 @@
+{
+  "name": "The Career Campus",
+  "description": "Premium school academic coaching (Class I-XII) and competitive exams coaching institute (UPSC, BPSC, JPSC, SSC, Banking, Railway) in Dhanbad, Jharkhand.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
